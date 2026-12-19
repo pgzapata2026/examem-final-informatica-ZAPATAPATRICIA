@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [[(https://gamma.app/docs/Requisitos-y-cobros-a-turistas-de-Brasil-y-Paraguay-ptuhw9zm4cxij2x)]]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
